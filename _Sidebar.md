@@ -1,4 +1,4 @@
-![Image of Machine](https://www.freepik.com/free-vector/illustration-cogwheel_2609999.htm#page=1&query=machine&position=2)
+![Image of Machine](https://i.ibb.co/zHjVTyk/6326.jpg)
 - [Home](https://www.google.com/)
 - UI
 - Code Modules
