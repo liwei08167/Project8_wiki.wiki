@@ -3,9 +3,9 @@ In this section we will compare our Todo App with the other one: “http://todol
 
 ## Contents
 - Competitor's Todo App
-  - [Overall score](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/_edit#overall-score)
-  - [Performance](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/_edit#1-most-performance-measurements-are-alerting-especially-speed-index-which-shows-how-quickly-the-contents-are-visibly-populated)
-  - [SEO](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/_edit#3-seo-improvements)
+  - [Overall score](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#overall-score)
+  - [Performance](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/#1-most-performance-measurements-are-alerting-especially-speed-index-which-shows-how-quickly-the-contents-are-visibly-populated)
+  - [SEO](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/#3-seo-improvements)
   - [Accessibility && PWA](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#4-accessibility-and-pwa-improvements)
 
 - Our Todo App
