@@ -1,9 +1,24 @@
 # Summary
 In this section we will compare our Todo App with the other one: “http://todolistme.net/” by using the **Chrome DevTools Audit**.
 
+## Contents
+- Competitor's Todo App
+  - [Overall score](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/_edit#overall-score)
+  - [Performance](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/_edit#1-most-performance-measurements-are-alerting-especially-speed-index-which-shows-how-quickly-the-contents-are-visibly-populated)
+  - [SEO](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit/_edit#3-seo-improvements)
+  - [Accessibility && PWA](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#4-accessibility-and-pwa-improvements)
+
+- Our Todo App
+  - [Overall](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#our-toto-app-audit-result)
+  - [performance](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#1-performance)
+  - [Best practice, SEO and Accessibility](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#2-best-practice-seo-and-accessibility-improvements)
+  - [PWA](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#3-pwa-improvements)
+
+- [In Conclusion](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit#in-conclusion)
+
 ## Competitor's Todo App 
 
-##Overall score
+## Overall score
 ![audit result](https://i.ibb.co/ns6B7ks/Screen-Shot-2019-12-07-at-20-58-10.png)
 
 The competitor’s Todo app is packed with more interactive features compared, however when we run the audit test and the score shows relative low score on all aspects.
