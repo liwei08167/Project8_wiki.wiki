@@ -1,10 +1,10 @@
-# Testing with Jasmine
 
 ![jasmine](https://i.ibb.co/hm9Ht0f/Screen-Shot-2019-12-18-at-14-17-35.jpg)
 
+## SpecRunner.html: 
 above screenshot image is from **SpecRunner.html** in the testing folder of the app, which includes testing for visual presentation and if there's any failing tests, then we will get the error message. 
 
-## Description
+### Description
 1. each dots is a test, green means success and red means failure
 2. title of testing suite
 3. title of testing function inside the suite
