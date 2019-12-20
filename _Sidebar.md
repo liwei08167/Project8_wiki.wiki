@@ -2,7 +2,5 @@
 - [**Home**](https://github.com/liwei08167/Project8_wiki/wiki)
 - [**UI**](https://github.com/liwei08167/Project8_wiki/wiki/UI)
 - [**Code Modules**]()
-  - [app.js]()
-  - [store.js]()
 - [**Testing with Jasmine**](https://github.com/liwei08167/Project8_wiki/wiki/Testing-with-Jasmine)
 - [**Performance Audit**](https://github.com/liwei08167/Project8_wiki/wiki/Performance-Audit)
